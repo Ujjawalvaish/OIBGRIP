@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>All Students</h1>
+    <table border="1" cellspacing="0" width="100">
+        <tr align="center">
+            <th>Name</th>
+            <th>age</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+        {% for student in students %}
+        <tr align="center">
+            <td>{{student.name}}</td>
+            <td>{{student.age}}</td>
+            <td>{{student.email}}</td>
+            <td>
+                <form action="{% url 'allStudents' %}" method="post" style="display:inline;">
+                    {% csrf_token %}
+                <button type="submit">Delete</button>
+                </form>
+            </td>
+
+        </tr>
+        {% endfor %}
+    </table>
+    <p><a href="{% url 'datastudent' %}">Add new student</a></p>
+</body>
+</html>
