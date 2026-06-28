@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+  <head >
+    <title>Project 1</title>
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <style>
+
+     * {box-sizing: border-box;}
+body {font-family: Verdana, sans-serif;}
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+.topnav .search-container {
+  float: center;
+}
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+	
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: #717171;
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
+        .pagination {
+  display: flex;
+  justify-content: center;
+  list-style: none; 
+  padding: 0px;
+}
+
+.pagination li a {
+  display: block; 
+  padding: 8px 12px;
+  text-decoration: none;
+  border: 1px solid gray;
+  color: black;  
+  margin: 0 4px;
+  border-radius: 5px;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ol li {
+  float: left;
+}
+
+ol li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ol li a:hover:not(.active) {
+  background-color: #111111;
+}
+
+ol li a.active {
+  background-color: #04AA6D;
+}
+        span{
+            border: 2px solid black;
+            font-size: 250%;
+            font-family: sans-serif;
+        }
+        h3{
+        
+            font-size: 250%;
+            border-style: double ;
+            border-width: 5px ;
+            border-color: black ;
+            border-radius:100px ;
+            font-weight: bold;
+        }
+        .h3{
+            background-color:rgb(0,119,217);
+        }
+        
+        body{
+            margin: 0;
+            min-height: 100vh;
+            background: url("background.png") center/cover no-repeat fixed;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-weight: 600;
+        }
+        .block-designing {
+    display: flex;
+    flex-direction: row;         
+    align-items: center;         
+    justify-content: space-between; 
+    gap: 40px;                    
+    padding: 40px;   
+    background-color: #010203;          
+}
+            .hero-section {
+    display: flex;
+    flex-direction: row;         
+    align-items: center;         
+    justify-content: space-between; 
+    gap: 40px;                    
+    padding: 40px;   
+    background-color: #5cbdd8;          
+}
+
+
+.text-content {
+    
+    flex: 1;                    
+    max-width: 50%;              
+}
+
+.image-content {
+    flex: 1;                     
+    display: flex;
+    justify-content: flex-end;   
+}
+
+
+.image-content img {
+    max-width: 100%;
+    height: auto;           
+}
+    </style>
+    
+    
+  </head>
+  <body style="background-color:rgba(210, 210, 199, 0.469)">
+<ol>
+  <li><a href="#home" class="active">Home</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li style="float:right"><a href="#about">About</a></li>
+</ol>
+      <img src="cardrift5.gif" alt="Description of GIF" style="width:auto; height:850px; display: block; margin-left: auto; margin-right: auto;">
+      <br>
+      <br><br><br>
+      <h1 align="center" style="color: #000000; font-size: 5.0em;">DISCOVER YOUR DREAM VEHICLE</h1>
+      <br>
+      <input style="height: 40px; width: 750px;display: block; margin: 0 auto; padding: 10px;" type="text" placeholder="Search..."align="center">
+      <br><br><br><br><br><br><br><br>
+      <div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 7</div>
+  <img src="prayagraj.jpeg" style="box-shadow: 39px 10px 11px 5px rgba(0, 0, 0, 0.24); border-radius: 54px;display:block; margin: 0 auto; height:50%; width: 50%;">
+  <h1 align="center" style="color: #000000">PRAYAGRAJ</h1>
+  <h4 style="color: #4e4d4d"><b> showroom is situated in a prime location ,offering easy access to major highways and transportation hubs.
+  in the city PRAYAGRAJ</b></h4>
+  <a href="#" style="background-color:rgb(0,119,217); color:white; border:none;display:block;margin: 0 auto;width: fit-content; padding:10px 20px; cursor:pointer;">EXPLORE</a>
+  
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 7</div>
+  <img src="bengaluru.jpeg" style="box-shadow: 39px 10px 11px 5px rgba(0, 0, 0, 0.24); border-radius: 54px;display:block; margin: 0 auto; height:50%; width: 50%;">
+  <h1 align="center" style="color: #000000">BENGLURU</h1>
+  <h4 style="color: #4e4d4d"><b>The showroom is situated in a prime location ,offering easy access to major highways and transportation hubs.
+  in the city BENGALURU</b>
+  </h4>
+  <a align="center" href="#" style="background-color:rgb(0,119,217); color:white; border:none;display:block;margin: 0 auto;width: fit-content; padding:10px 20px; cursor:pointer;">EXPLORE</a>
+  
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 7</div>
+  <img src="testdrive.jpeg" style="box-shadow: 39px 10px 11px 5px rgba(0, 0, 0, 0.24); border-radius: 54px;display:block; margin: 0 auto; height:50%; width: 50%;">
+  <h1 align="center" style="color: #000000">TEST DRIVE</h1>
+  <h4 style="color: #4e4d4d"><b>You can book your test drive now! and explore the features of our vehicles.</b></h4>
+  <a href="#" style="background-color:rgb(0,119,217); color:white; border:none;display:block;margin: 0 auto;width: fit-content; padding:10px 20px; cursor:pointer;">EXPLORE</a>
+  
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">4 / 7</div>
+  <img src="servicecenter.jpeg" style="box-shadow: 39px 10px 11px 5px rgba(0, 0, 0, 0.24); border-radius: 54px;display:block; margin: 0 auto; height:50%; width: 50%;">
+    <h1 align="center" style="color: #000000">SERVICE CENTER</h1>
+  <h4 style="color: #4e4d4d"><b>If you experience any issues with your vehicle, our service center is here to help. Our skilled technicians are ready to assist you with any maintenance or repair needs.</b></h4>
+  <a href="#" style="background-color:rgb(0,119,217); color:white; border:none;display:block;margin: 0 auto;width: fit-content; padding:10px 20px; cursor:pointer;">EXPLORE</a>
+  
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">5 / 7</div>
+  <img src="insurance.jpeg" style="box-shadow: 39px 10px 11px 5px rgba(0, 0, 0, 0.24); border-radius: 54px;display:block; margin: 0 auto; height:50%; width: 50%;">
+    <h1 align="center" style="color: #000000">CAR INSURANCE</h1>
+  <h4 style="color: #4e4d4d"><b>Car Insurance is an essential aspect of vehicle ownership, providing financial protection in case of accidents or damage. Our insurance services offer peace of mind and coverage for your vehicle.</b></h4>
+  <a href="#" style="background-color:rgb(0,119,217); color:white; display:block;margin: 0 auto;width: fit-content; border:none; padding:10px 20px; cursor:pointer;">EXPLORE</a>
+  
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">6 / 7</div>
+  <img src="wheel.jpeg" style="box-shadow: 39px 10px 11px 5px rgba(0, 0, 0, 0.24); border-radius: 54px;display:block; margin: 0 auto; height:50%; width: 50%;">
+  <h1 align="center" style="color: #000000">WHEELS</h1>
+  <h4 style="color: #4e4d4d"><b> Get quality wheel are available for your vehicle. Our wheel services ensure optimal performance, safety, and aesthetics, enhancing your driving experience.</b></h4>
+  <a href="#" style="background-color:rgb(0,119,217); color:white; display:block;margin: 0 auto;width: fit-content; border:none; padding:10px 20px; cursor:pointer;">EXPLORE</a>
+  
+</div>
+<div class="mySlides fade">
+  <div class="numbertext">7 / 7</div>
+  <img src="carwash.jpeg" style="box-shadow: 39px 10px 11px 5px rgba(0, 0, 0, 0.24); border-radius: 54px;display:block; margin: 0 auto; height:50%; width: 50%;">
+    <h1 align="center" style="color: #000000">CAR WASH</h1>
+  <h4 style="color: #4e4d4d"><b>car wash services are available for your vehicle. Our cleaning experts ensure your car looks its best, maintaining its appearance and value.</b></h4>
+  <a href="#" style="background-color:rgb(0,119,217); color:white; display:block;margin: 0 auto;width: fit-content; border:none; padding:10px 20px; cursor:pointer;">EXPLORE</a>
+  
+</div>
+
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span>
+  <span class="dot"></span> 
+</div>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+  setTimeout(showSlides, 8000); 
+}
+</script>
+
+
+
+
+
+
+<br><br><br>
+        <h1 align="center" style="color: #000000; font-size: 5.0em;">EXPERIENCE LUXURY CAR</h1>
+        <br>
+        <img src="direction.jpeg"style="display:block; margin: 0 auto; height:100%; width: 100%;">
+        <br><br><br>
+        <div class="w3-container ; style= "display: flex; align-items: center; gap: 20px;">
+        <div class="hero-section">
+        <div class="text-content">
+        <h4 style="color:rgb(244, 237, 237); font-size: 2.5em;">----COMPACT SUV----</h4>
+        <h1 style="color: #000000; font-size: 4.0em;">CHALLENGE</h1>
+        <p>The VULCAN a sleek and modern four-door sedan designed for those<br> who appreciate sharp styling and a refined driving experience.<br> Embodying the classic three-box silhouette, it features<br> a low profile and a distinctly elegant, sweeping roofline that<br> flows effortlessly into a separate, locked trunk compartment. Built low to the<br> ground for optimal stability and aerodynamic efficiency, the Virgus<br> blends daily practicality with a sporty edge, making it an ideal <br>choice for city commuting and high-speed highway cruising alike.</p>
+        <a href="http://127.0.0.1:5500/VIRGUS2.html#" button class="learn-more-btn" style = "background-color:rgb(0, 0, 0); color:white; border:none; padding:10px 20px; cursor:pointer;">see the result-></button>
+        </div>
+        <div class="image-content">
+        <img src="Suv.jpeg" alt="Vulcan SUV">
+        </div>
+        </div>
+        </div>
+        <div    style= "display: flex; align-items: center; gap: 20px;">
+        <div class="hero-section">
+        <div class="text-content">
+        <h4 style="color:rgb(244, 237, 237); font-size: 2.5em;">----COMPACT SUV----</h4>
+        <h1  style="color: #000000; font-size: 4.0em;">CHALLENGE</h1>
+        <p>The VULCAN a sleek and modern four-door sedan designed for those<br> who appreciate sharp styling and a refined driving experience.<br> Embodying the classic three-box silhouette, it features<br> a low profile and a distinctly elegant, sweeping roofline that<br> flows effortlessly into a separate, locked trunk compartment. Built low to the<br> ground for optimal stability and aerodynamic efficiency, the Virgus<br> blends daily practicality with a sporty edge, making it an ideal <br>choice for city commuting and high-speed highway cruising alike.</p>
+        <a href="http://127.0.0.1:5500/VIRGUS2.html#" button class="learn-more-btn" style = "background-color:rgb(0, 0, 0); color:white; border:none; padding:10px 20px; cursor:pointer;">see the result-></button>
+        </div>
+        <div class="image-content">
+        <img src="Sedan.jpeg" alt="Vulcan Sedan">
+        </div>
+        </div>
+        </div>
+        <div class="w3-container ;  style= "display: flex; align-items: center; gap: 20px;">
+        <div class="hero-section">
+        <div class="text-content">
+        <h4 style="color:rgb(244, 237, 237); font-size: 2.5em;">----COMPACT SUV----</h4>
+        <h1  style="color: #000000; font-size: 4.0em;">CHALLENGE</h1>
+        <p>The VULCAN is a low-slung, ultra-high-performance supercar engineered for<br> raw speed and breathtaking aerodynamics. Designed to cut<br> through the air with a razor-sharp, mid-engine silhouette,<br> it features a wide, aggressive stance and a lightweight body<br> that sits mere inches off the asphalt for maximum cornering grip. Driven by<br> pure power and track-focused technology, the Virgus trades everyday <br>cargo space for an exotic, head-turning design and explosive acceleration,<br> making it an absolute masterpiece of automotive engineering<br> built purely for the thrill of the drive.</p>
+        </p>
+        <a href="http://127.0.0.1:5500/VIRGUS2.html#" button class="learn-more-btn" style = "background-color:rgb(0, 0, 0); color:white; border:none; padding:10px 20px; cursor:pointer;">see the result-></button>
+        </div>
+
+    <div class="image-content">
+    <img src="supercar.jpeg" alt="Vulcan SUV">
+    </div>
+    </div>
+      </div>
+      
+      
+      <ul class="pagination">
+  <li><a href="#">&laquo;</a></li>
+  <li><a href="#">1</a></li>
+  <li><a href="http://127.0.0.1:5500/VIRGUS2.html#">2</a></li>
+  <li><a href="http://127.0.0.1:5500/VIRGUS3.html">3</a></li>
+  <li><a href="#">4</a></li>
+  <li><a href="#">5</a></li>
+  <li><a href="#">&raquo;</a></li>
+</ul>   
+<br><br><br><br>
+<hr active active style="border: 1px solid rgb(234, 218, 218);">
+<h2 align="center">ABOUT US </h2>
+<ul class = "block-designing" style="color: rgb(40, 30, 30) display=#000000; margin: 0 auto; padding: 10px;">
+  <th><big>Popular Models</big></th>
+  <li>Electric Cars</li>
+  <li>Plug in Hybrid</li>
+  <li>SUV</li>
+  <li>Coupe</li>
+  <li>Convertible</li>
+</ul>
+<ul class = "block-designing" style="color: rgb(247, 233, 233)">
+  <th><big>Buy a vehicle</big></th>
+  <li>Find a new car</li>
+  <li>configure your car </li>
+  <li>All brounches</li>
+  <li>Model overview</li>
+  <li>Corporate Programs</li>
+</ul>
+<ul class = "block-designing" style="color: rgb(241, 225, 225)">
+  <th><big>Shopping Guide </big></th>
+  <li>Book a test drive</li>
+  <li>Nearest showroom </li>
+  <li>Finance</li>
+  <li>VULCAN Collection</li>
+  <li></li>
+</ul>
+<ul class = "block-designing" style="color: rgb(241, 231, 231)">
+  <th><big>Owners </big></th>
+  <li>BOOK a service appointment</li>
+  <li>Owners manual </li>
+  <li>Service warranty terms and conditions</li>
+  <li>FAQ</li>
+  <li></li>
+  <hr style="border: 1px solid rgb(241, 233, 233);">
+  <p><b>2026. VULCAN-Automotive India Pvt. Ltd.All Rights Reserved(provider)  </b></p>
+  <a href ="#">cookies</a>
+  <a href ="#">Data Protection</a>
+  <a href ="#">Legal Notice</a>
+  <br>
+  <br>
+  <p><b>caution-Fraudulent job Offerings</b></p>
+</ul>
+</body>
+</html>
